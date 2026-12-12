@@ -9,7 +9,7 @@ If your interests align, hit me up. [edsdr.com](https://edsdr.com) · [contact@e
 ### Some Projects
 
 - [My portfolio](https://edsdr.com): main hub for my work and projects, with live three.js scenes.
-- [Morarei](https://morarei.com.br/): 24/7 customer service via WhatsApp, sales management, rental agreements, and commission payouts on a single system.
+- [Morarei](https://morarei.com.br/): 24/7 customer service via WhatsApp, sales management, rental agreements, commission payouts in a single system.
 - [Determinate Intelligence](https://determinate.org/): a typed runtime for multi-agent worlds. The LLM narrates, the runtime owns the truth, and a checker validates every state transition before it commits.
 - [Torus](https://github.com/renlabs-dev/torus-ts): the Turborepo monorepo behind [Torus](https://torus.network/) apps, typesafe end to end from Rust chain types to tRPC and Drizzle.
 - [Higher Order Company](https://higherorderco.com): landing page built with Next, [featured by Fireship](https://www.youtube.com/watch?v=HCOQmKTFzYY&t=96s) (1.3M+ views).
